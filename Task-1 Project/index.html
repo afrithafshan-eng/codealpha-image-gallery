@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>📸 My Image Gallery</h1>
+        <p>Explore beautiful moments through images</p>
+    </header>
+
+    <!-- Category Filters -->
+    <section class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+        <button class="filter-btn" data-filter="travel">Travel</button>
+    </section>
+
+    <!-- Gallery -->
+    <main class="gallery">
+
+        <!-- Nature -->
+        <div class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7"
+                 alt="Beautiful mountain landscape">
+            <div class="image-info">
+                <h3>Mountain View</h3>
+                <p>Nature</p>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+                 alt="Green mountains and lake">
+            <div class="image-info">
+                <h3>Peaceful Lake</h3>
+                <p>Nature</p>
+            </div>
+        </div>
+
+        <!-- Animals -->
+        <div class="gallery-item" data-category="animals">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d"
+                 alt="Golden dog">
+            <div class="image-info">
+                <h3>Happy Dog</h3>
+                <p>Animals</p>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="animals">
+            <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131"
+                 alt="Cute cat">
+            <div class="image-info">
+                <h3>Cute Cat</h3>
+                <p>Animals</p>
+            </div>
+        </div>
+
+        <!-- Travel -->
+        <div class="gallery-item" data-category="travel">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                 alt="Beautiful beach">
+            <div class="image-info">
+                <h3>Tropical Beach</h3>
+                <p>Travel</p>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="travel">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1"
+                 alt="Beautiful travel destination">
+            <div class="image-info">
+                <h3>Travel Adventure</h3>
+                <p>Travel</p>
+            </div>
+        </div>
+
+    </main>
+
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">&times;</button>
+
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="Selected image">
+            <h2 id="lightboxTitle"></h2>
+            <p id="lightboxCategory"></p>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+
+    </div>
+
+
+    <footer>
+        <p>© 2026 My Image Gallery | Task 1</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
